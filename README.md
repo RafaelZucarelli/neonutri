@@ -154,7 +154,7 @@ O projeto foi modelado com **UML** utilizando o Lucidchart, incluindo:
 
 | Nome | GitHub |
 |------|--------|
-| Rafael Alves Zucarelli | [@seu-usuario](https://github.com/RafaelZucarelli) |
+| Rafael Alves Zucarelli | [@RafaelZucarelli](https://github.com/RafaelZucarelli) |
 | Wellington de Paula Prestes | 
 
 **Orientador:** Prof. Roberson Ferreira  
